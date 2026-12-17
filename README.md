@@ -1,5 +1,3 @@
-![Nitin Madanala · Backend engineering and open source](./profile.svg)
-
 # Hey, I'm Tintin (Nitinane)
 
 ### AI Engineer in Progress | Full-Stack Developer | Open-Source Contributor
